@@ -1,0 +1,572 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #092f20;
+    background-color: #f7fbf6;
+}
+
+a {
+    text-decoration: none;
+}
+
+#Navbar {
+    min-height: 70px;
+    display: flex;
+    background-color: #022E1B;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 5%;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: whitesmoke;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 21px;
+}
+
+.logo_pic {
+    color: #7edb39;
+    font-size: 30px;
+}
+
+.navlinks {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.navlinks a {
+    color: whitesmoke;
+    font-size: 15px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.navlinks a:hover,
+.navlinks a.active {
+    border-bottom: 2px solid #8bdc4c;
+}
+
+.nav_button {
+    display: flex;
+    min-height: 43px;
+    padding: 0 22px;
+    background-color: #c2f2a4;
+    border-radius: 14px;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav_button a {
+    color: #092f20;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.menu_button {
+    display: none;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* Home Hero Section */
+
+.hero_section {
+    min-height: 530px;
+    background-color: #eaf5f5;
+    background-image: linear-gradient(90deg, rgba(234,245,245,0.97) 0%, rgba(234,245,245,0.88) 34%, rgba(234,245,245,0.05) 70%),url("backgrounds/eco-city-transport.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 55px 6%;
+}
+
+.hero_sec_content {
+    max-width: 550px;
+}
+
+#short_heading {
+    margin-bottom: 17px;
+    color: #245b2a;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+#hero_heading {
+    color: #072c1b;
+    font-size: clamp(42px, 5vw, 62px);
+    font-weight: 700;
+    line-height: 1.08;
+}
+
+#hero_heading2 {
+    color: #2a7218;
+    font-size: clamp(36px, 4.2vw, 51px);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+#hero_content1 {
+    margin-top: 18px;
+    color: #173b2a;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 490px;
+}
+
+.hero_buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.main_button,
+.second_button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 24px;
+    border-radius: 13px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main_button {
+    background-color: #08712f;
+    color: white;
+    border: 1px solid #08712f;
+}
+
+.main_button:hover {
+    background-color: #044b20;
+    transform: translateY(-2px);
+}
+
+.second_button {
+    color: #123c25;
+    border: 1px solid #276b3a;
+    background-color: rgba(255,255,255,0.5);
+}
+
+.second_button:hover {
+    background-color: #d9f0d0;
+}
+
+/* Statistics */
+
+.stats_section {
+    width: 92%;
+    margin: -38px auto 55px;
+    position: relative;
+    background-color: #e8f5e5;
+    border-radius: 22px;
+    padding: 24px 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    box-shadow: 0 8px 25px rgba(14, 65, 34, 0.08);
+}
+
+.stat_item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    padding: 8px;
+    border-right: 1px solid #d4e7d0;
+}
+
+.stat_item:last-child {
+    border-right: none;
+}
+
+.stat_icon {
+    color: #398b20;
+    font-size: 34px;
+}
+
+.stat_item h3 {
+    font-size: 22px;
+}
+
+.stat_item p {
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+/* Common Sections */
+
+.section {
+    padding: 55px 5%;
+}
+
+.section_heading {
+    text-align: center;
+    margin: 0 auto 30px;
+    max-width: 720px;
+}
+
+.section_tag {
+    color: #2a7218;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.section_heading h2 {
+    font-size: clamp(27px, 3vw, 36px);
+    color: #092f20;
+    margin: 9px 0;
+}
+
+.section_heading p {
+    color: #53665a;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.solution_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.solution_card {
+    background-color: white;
+    border: 1px solid #e2ebe2;
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: 0 7px 20px rgba(11, 54, 28, 0.07);
+    transition: 0.3s;
+}
+
+.solution_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(11, 54, 28, 0.12);
+}
+
+.solution_card img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    display: block;
+}
+
+.card_content {
+    padding: 18px;
+}
+
+.card_content h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.card_content p {
+    color: #53665a;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.card_link {
+    display: inline-block;
+    color: #24752a;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.benefits_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.benefit_item {
+    background: #eef7eb;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.benefit_item .stat_icon {
+    font-size: 30px;
+}
+
+.benefit_item h3 {
+    margin: 10px 0 7px;
+    font-size: 17px;
+}
+
+.benefit_item p {
+    color: #53665a;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* CTA Banner */
+
+.cta_banner {
+    margin: 30px 5% 65px;
+    padding: 30px 5%;
+    border-radius: 20px;
+    color: white;
+    background: linear-gradient(90deg, rgba(2,46,27,0.96), rgba(2,46,27,0.72)), url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=85") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cta_banner h2 {
+    font-size: clamp(21px, 3vw, 29px);
+    margin-bottom: 7px;
+}
+
+.cta_banner p {
+    font-size: 14px;
+    color: #e4f2e6;
+}
+
+/* Inner Pages */
+
+.page_hero {
+    padding: 85px 7%;
+    background: linear-gradient(90deg, rgba(2,46,27,0.94), rgba(2,46,27,0.72)), url("https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&q=85") center/cover;
+    color: white;
+}
+
+.page_hero h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    margin-bottom: 12px;
+}
+
+.page_hero p {
+    max-width: 650px;
+    line-height: 1.8;
+    color: #e2f0e4;
+}
+
+.content_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+}
+
+.content_grid img {
+    width: 100%;
+    min-height: 270px;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.content_text h2 {
+    font-size: 27px;
+    margin-bottom: 13px;
+}
+
+.content_text p {
+    color: #53665a;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.info_box {
+    background: #eaf5e5;
+    border-left: 4px solid #398b20;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 18px;
+}
+
+.info_box p {
+    margin: 0;
+}
+
+/* Contact and Footer */
+
+.contact_section {
+    background-color: #edf6eb;
+    padding: 45px 5%;
+    text-align: center;
+}
+
+.contact_section h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.contact_section p {
+    color: #53665a;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.footer {
+    background-color: #022e1b;
+    color: white;
+    padding: 38px 5% 18px;
+}
+
+.footer_grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.footer h3 {
+    margin-bottom: 12px;
+}
+
+.footer p,
+.footer a {
+    color: #d4e5d8;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer_links {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer a:hover {
+    color: #c2f2a4;
+}
+
+.footer_bottom {
+    border-top: 1px solid rgba(255,255,255,0.18);
+    padding-top: 15px;
+    text-align: center;
+    color: #c4d8ca;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    #Navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu_button {
+        display: block;
+        margin-left: auto;
+    }
+
+    .nav_button {
+        display: none;
+    }
+
+    .navlinks {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 17px;
+        padding: 12px 0;
+    }
+
+    .navlinks.show {
+        display: flex;
+    }
+
+    .stats_section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat_item:nth-child(2) {
+        border-right: none;
+    }
+
+    .stat_item:nth-child(3),
+    .stat_item:nth-child(4) {
+        border-top: 1px solid #d4e7d0;
+    }
+
+    .solution_grid,
+    .benefits_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero_section {
+        min-height: 590px;
+        background-image: linear-gradient(90deg, rgba(234,245,245,0.97), rgba(234,245,245,0.75)), url("backgrounds/eco-city-transport.png");
+        background-position: center;
+        padding: 45px 6%;
+    }
+
+    #short_heading {
+        font-size: 12px;
+    }
+
+    #hero_content1 {
+        font-size: 14px;
+    }
+
+    .stats_section {
+        width: 90%;
+        padding: 15px 8px;
+    }
+
+    .stat_item {
+        justify-content: flex-start;
+        gap: 8px;
+    }
+
+    .stat_icon {
+        font-size: 25px;
+    }
+
+    .stat_item h3 {
+        font-size: 17px;
+    }
+
+    .stat_item p {
+        font-size: 10px;
+    }
+
+    .solution_grid,
+    .benefits_grid,
+    .content_grid,
+    .footer_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta_banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page_hero {
+        padding: 60px 6%;
+    }
+}

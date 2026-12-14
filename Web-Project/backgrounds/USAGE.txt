@@ -1,0 +1,15 @@
+BACKGROUND IMAGE USAGE
+
+Use one of these in your CSS:
+
+.hero {
+  background-image: url("../backgrounds/hero-green-landscape.png");
+  background-size: cover;
+  background-position: center;
+}
+
+Other options:
+- eco-city-transport.png
+- ev-charging-hub.png
+
+Adjust the relative path (../) based on where your CSS file is located.
